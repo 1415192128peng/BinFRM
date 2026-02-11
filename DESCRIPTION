@@ -1,0 +1,17 @@
+Package: BinFRM
+Title: Rapid Screening of Environmental Mixtures for Binary Health Outcomes
+Version: 0.1.0
+Authors@R: 
+    person("Yupeng", "Huang", email = "huangyupeng1207@163.com", role = c("aut", "cre"))
+Description: Implements the Binary Functional Regression Model (BinFRM) proposed by Huang et al. (2025). 
+    This package provides a computationally efficient approach for screening high-dimensional environmental 
+    mixtures associated with binary health outcomes using B-spline basis expansion and permutation tests.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    fda,
+    stats,
+    utils
